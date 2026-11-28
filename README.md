@@ -31,7 +31,7 @@
 <tr>
 <td width="58%" valign="top">
 
-### Hello, I'm Kaif 👋
+### Hello, I'm Attar Mohamad Kaif 👋
 
 Computer Science and Engineering graduate (**8.5 CGPA, First-Class Distinction**) based in Pune, India, with hands-on experience in **full-stack development, data analytics, ETL pipelines, and cybersecurity**.
 
