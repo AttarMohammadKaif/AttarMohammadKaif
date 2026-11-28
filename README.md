@@ -4,13 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=42&duration=2500&pause=1500&color=00C6FF&center=true&vCenter=true&repeat=false&width=900&height=85&lines=ATTAR+MOHAMAD+KAIF" alt="Attar Mohamad Kaif"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=24&duration=2600&pause=900&color=E2F3FF&center=true&vCenter=true&width=850&height=50&lines=Software+Engineer+%7C+Data+Analyst+%7C+Full-Stack+Developer;Building+Scalable+REST+APIs+%26+Web+Apps;Turning+Raw+Data+into+Actionable+Insights;Python+%7C+Django+%7C+FastAPI+%7C+React+%7C+SQL" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=24&duration=2600&pause=900&color=0284C7&center=true&vCenter=true&width=900&height=50&lines=Software+Engineer+%7C+Data+Engineer+%7C+AI%2FML+Developer;Building+Scalable+REST+APIs+%26+Full-Stack+Web+Apps;Engineering+ETL+Pipelines+%26+Star-Schema+Models;Python+%7C+SQL+%7C+Django+%7C+FastAPI+%7C+React+%7C+Power+BI" alt="Animated introduction"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/B.E._CSE-8.5_CGPA_(DISTINCTION)-0284C7?style=for-the-badge&labelColor=020617" alt="Education"/>
+<img src="https://img.shields.io/badge/B.TECH_CSE-8.5_CGPA_(DISTINCTION)-0284C7?style=for-the-badge&labelColor=020617" alt="Education"/>
 <img src="https://img.shields.io/badge/BASED%20IN-PUNE%2C%20INDIA-0284C7?style=for-the-badge&labelColor=020617" alt="Location"/>
-<img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20%C2%B7%20DATA%20%C2%B7%20AI%2FML-0284C7?style=for-the-badge&labelColor=020617" alt="Focus"/>
+<img src="https://img.shields.io/badge/FOCUS-BACKEND%20%C2%B7%20DATA%20%C2%B7%20AI%2FML-0284C7?style=for-the-badge&labelColor=020617" alt="Focus"/>
 
 <br/><br/>
 
@@ -33,34 +33,37 @@
 
 ### Hello, I'm Attar Mohamad Kaif 👋
 
-Computer Science and Engineering graduate (**8.5 CGPA, First-Class Distinction**) based in Pune, India, with hands-on experience in **full-stack development, data analytics, ETL pipelines, and cybersecurity**.
+B.Tech Computer Science & Engineering graduate (**8.5 CGPA, First-Class Distinction**) from M.S. Bidve Engineering College, based in Pune, India.
 
-I build modular backend APIs, normalized database architectures, and interactive BI dashboards that bridge raw data and user-ready applications.
+With fintech internship experience at **Bluestock Fintech**, I bridge **backend software engineering, data engineering, BI analytics, and applied AI/ML**—turning raw, multi-source data into optimized SQL models, scalable REST APIs, and decision-ready dashboards.
 
-- ⚙️ **Backend & APIs** with Python, Django, DRF & FastAPI
-- ⚛️ **Full-Stack Web Apps** using React, JavaScript, HTML & CSS
-- 📊 **Data Analytics & BI** via SQL, Power BI, Tableau & Excel
-- 🛡️ **Network Security** trained with Cisco Packet Tracer
-- 🎨 **UI/UX & Visual Design** crafted in Figma & Canva
-- 🏆 **Leadership** — Hackathon Head Organizer & University Student Coordinator
+- ⚙️ **Backend & APIs** with Python, Django, DRF, FastAPI & SQLAlchemy
+- 🗄️ **Data Engineering & SQL** — ETL pipelines, star-schema & 3NF modeling, window functions, triggers & query tuning (**25% faster runtime across 100K+ records**)
+- 🤖 **AI/ML & NLP** with scikit-learn, NLTK, TF-IDF, classification & regression
+- 📊 **BI & Analytics** via Power BI, Tableau, Excel, EDA & A/B testing
+- ⚛️ **Frontend & Design** using React, JavaScript (ES6+), HTML5, CSS3 & Figma
 
 </td>
 <td width="42%" valign="top">
 
-```yaml
+```bash
 $ whoami
 attar-mohamad-kaif
 
 $ cat profile.yml
-role:       Software & Data Engineer
+role:       Software, Data & AI Engineer
 location:   Pune, Maharashtra, India
-degree:     B.E. Computer Science (8.5 CGPA)
+degree:     B.Tech CSE (8.5 CGPA)
 experience:
-  - Data Analyst Intern @ Blue Stock Fintech
+  - Data Analyst Intern @ Bluestock Fintech
   - Cybersecurity Intern @ Cisco
-  - Freelance UI/Graphic Designer
-stack:      [Python, Django, FastAPI, React,
+core_stack: [Python, SQL, PL/SQL, Django,
+             FastAPI, React, scikit-learn,
              MySQL, Power BI, Tableau]
+impact:
+  - 25% faster SQL queries (100K+ rows)
+  - 35% faster reporting via 5+ SQL views
+  - 99%+ data accuracy in ETL pipelines
 
-$echo$STATUS
+$ echo $STATUS
 open_to_opportunities
