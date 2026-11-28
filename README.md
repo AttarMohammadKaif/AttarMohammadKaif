@@ -47,7 +47,7 @@ I build modular backend APIs, normalized database architectures, and interactive
 </td>
 <td width="42%" valign="top">
 
-```bash
+```yaml
 $ whoami
 attar-mohamad-kaif
 
