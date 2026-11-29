@@ -271,7 +271,7 @@ Applied machine learning models for NLP classification, churn, and demand foreca
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph-ashutosh00710.vercel.app/graph?username=AttarMohammadKaif&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20Contribution%20Activity" alt="Contribution graph"/>
+<img width="95%" src="https://ghchart.rshah.org/0284C7/AttarMohammadKaif" alt="Attar Mohamad Kaif's GitHub Contribution Chart"/>
 
 </div>
 
