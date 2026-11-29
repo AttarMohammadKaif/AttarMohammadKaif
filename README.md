@@ -245,20 +245,6 @@ Applied machine learning models for NLP classification, churn, and demand foreca
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:00C6FF,100:020617" width="100%" alt=""/>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=55&lines=GITHUB+TROPHIES" alt="GitHub trophies"/>
-</div>
-
-<div align="center">
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-<img src="https://github-profile-trophy.vercel.app/?username=AttarMohammadKaif&theme=discord&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=4" width="95%" alt="GitHub trophies"/>
-</a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:00C6FF,100:020617" width="100%" alt=""/>
-
-<div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=1500&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=false&width=700&height=55&lines=GITHUB+ANALYTICS" alt="GitHub analytics"/>
 </div>
 
@@ -285,7 +271,7 @@ Applied machine learning models for NLP classification, churn, and demand foreca
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=AttarMohammadKaif&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20Contribution%20Activity" alt="Contribution graph"/>
+<img width="98%" src="https://github-readme-activity-graph-ashutosh00710.vercel.app/graph?username=AttarMohammadKaif&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20Contribution%20Activity" alt="Contribution graph"/>
 
 </div>
 
