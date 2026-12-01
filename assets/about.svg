@@ -1,0 +1,42 @@
+<svg width="1200" height="295" viewBox="0 0 1200 295" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Left Terminal Card -->
+  <rect width="735" height="295" rx="12" fill="#060D1A" stroke="#1E293B"/>
+  <circle cx="24" cy="22" r="5.5" fill="#2563EB"/>
+  <circle cx="42" cy="22" r="5.5" fill="#1D4ED8"/>
+  <circle cx="60" cy="22" r="5.5" fill="#1E3A8A"/>
+  <text x="715" y="26" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="13">~/about.sh</text>
+  <line x1="0" y1="42" x2="735" y2="42" stroke="#1E293B"/>
+
+  <text x="28" y="76" fill="#3B82F6" font-family="Consolas, monospace" font-size="15" font-weight="700">$ whoami</text>
+  <text x="28" y="100" fill="#E2E8F0" font-family="Consolas, monospace" font-size="15">attar mohamad kaif · software &amp; data engineer (ex-Bluestock Fintech)</text>
+
+  <text x="28" y="140" fill="#3B82F6" font-family="Consolas, monospace" font-size="15" font-weight="700">$ cat focus.txt</text>
+  <text x="28" y="164" fill="#E2E8F0" font-family="Consolas, monospace" font-size="15">Python · SQL · PL/SQL · Django · FastAPI · React</text>
+  <text x="28" y="188" fill="#E2E8F0" font-family="Consolas, monospace" font-size="15">ETL Pipelines · Star Schema · Power BI · scikit-learn</text>
+
+  <text x="28" y="228" fill="#3B82F6" font-family="Consolas, monospace" font-size="15" font-weight="700">$ echo $LOCATION</text>
+  <text x="28" y="252" fill="#E2E8F0" font-family="Consolas, monospace" font-size="15">Pune, Maharashtra, India</text>
+  <text x="28" y="276" fill="#3B82F6" font-family="Consolas, monospace" font-size="15">$ █</text>
+
+  <!-- Right Beyond The Terminal Card -->
+  <rect x="755" y="0" width="445" height="295" rx="12" fill="#060D1A" stroke="#1E293B"/>
+  <text x="785" y="38" fill="#FFFFFF" font-family="Impact, Arial Black, sans-serif" font-size="21" letter-spacing="1">BEYOND THE TERMINAL</text>
+
+  <!-- Item 1 -->
+  <rect x="785" y="64" width="46" height="46" rx="10" fill="#0F172A" stroke="#1D4ED8"/>
+  <text x="808" y="94" text-anchor="middle" font-size="22">♟️</text>
+  <text x="848" y="84" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Chess &amp; Logic Puzzles</text>
+  <text x="848" y="104" fill="#64748B" font-family="Consolas, monospace" font-size="13">Strategic thinking off-duty</text>
+
+  <!-- Item 2 -->
+  <rect x="785" y="136" width="46" height="46" rx="10" fill="#0F172A" stroke="#1D4ED8"/>
+  <text x="808" y="166" text-anchor="middle" font-size="22">🏏</text>
+  <text x="848" y="156" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Cricket &amp; Badminton</text>
+  <text x="848" y="176" fill="#64748B" font-family="Consolas, monospace" font-size="13">Team sports &amp; fitness</text>
+
+  <!-- Item 3 -->
+  <rect x="785" y="208" width="46" height="46" rx="10" fill="#0F172A" stroke="#1D4ED8"/>
+  <text x="808" y="238" text-anchor="middle" font-size="22">📚</text>
+  <text x="848" y="228" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Reading &amp; Public Speaking</text>
+  <text x="848" y="248" fill="#64748B" font-family="Consolas, monospace" font-size="13">University Best Anchor &amp; Coordinator</text>
+</svg>

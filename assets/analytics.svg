@@ -1,0 +1,77 @@
+<svg width="1200" height="405" viewBox="0 0 1200 405" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="405" rx="14" fill="#060D1A" stroke="#1E293B"/>
+
+  <!-- Top 4 KPI Boxes -->
+  <rect x="28" y="24" width="272" height="105" rx="10" fill="#091224" stroke="#1E293B"/>
+  <text x="52" y="76" fill="#2563EB" font-family="Impact, Arial Black, sans-serif" font-size="40">0</text>
+  <text x="52" y="102" fill="#64748B" font-family="Consolas, monospace" font-size="12" font-weight="700">FOLLOWERS</text>
+
+  <rect x="318" y="24" width="272" height="105" rx="10" fill="#091224" stroke="#1E293B"/>
+  <text x="342" y="76" fill="#2563EB" font-family="Impact, Arial Black, sans-serif" font-size="40">0</text>
+  <text x="342" y="102" fill="#64748B" font-family="Consolas, monospace" font-size="12" font-weight="700">FOLLOWING</text>
+
+  <rect x="608" y="24" width="272" height="105" rx="10" fill="#091224" stroke="#1E293B"/>
+  <text x="632" y="76" fill="#2563EB" font-family="Impact, Arial Black, sans-serif" font-size="40">11</text>
+  <text x="632" y="102" fill="#64748B" font-family="Consolas, monospace" font-size="12" font-weight="700">REPOSITORIES</text>
+
+  <rect x="898" y="24" width="274" height="105" rx="10" fill="#091224" stroke="#1E293B"/>
+  <text x="922" y="76" fill="#2563EB" font-family="Impact, Arial Black, sans-serif" font-size="40">41</text>
+  <text x="922" y="102" fill="#64748B" font-family="Consolas, monospace" font-size="12" font-weight="700">CONTRIBUTIONS</text>
+
+  <!-- Monthly Bar Chart Box -->
+  <rect x="28" y="148" width="790" height="225" rx="10" fill="#091224" stroke="#1E293B"/>
+  <text x="52" y="180" fill="#FFFFFF" font-family="Impact, Arial Black, sans-serif" font-size="18" letter-spacing="1">CONTRIBUTIONS PER MONTH</text>
+  <text x="71" y="309" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12" font-weight="700">0</text>
+<rect x="55" y="317" width="32" height="8" rx="5" fill="#1D4ED8"/>
+<text x="71" y="346" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="12">Dec</text>
+<text x="133" y="309" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12" font-weight="700">0</text>
+<rect x="117" y="317" width="32" height="8" rx="5" fill="#1D4ED8"/>
+<text x="133" y="346" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="12">Jan</text>
+<text x="195" y="309" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12" font-weight="700">0</text>
+<rect x="179" y="317" width="32" height="8" rx="5" fill="#1D4ED8"/>
+<text x="195" y="346" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="12">Feb</text>
+<text x="257" y="309" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12" font-weight="700">0</text>
+<rect x="241" y="317" width="32" height="8" rx="5" fill="#1D4ED8"/>
+<text x="257" y="346" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="12">Mar</text>
+<text x="319" y="309" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12" font-weight="700">0</text>
+<rect x="303" y="317" width="32" height="8" rx="5" fill="#1D4ED8"/>
+<text x="319" y="346" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="12">Apr</text>
+<text x="381" y="309" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12" font-weight="700">0</text>
+<rect x="365" y="317" width="32" height="8" rx="5" fill="#1D4ED8"/>
+<text x="381" y="346" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="12">May</text>
+<text x="443" y="309" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12" font-weight="700">0</text>
+<rect x="427" y="317" width="32" height="8" rx="5" fill="#1D4ED8"/>
+<text x="443" y="346" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="12">Jun</text>
+<text x="505" y="309" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12" font-weight="700">2</text>
+<rect x="489" y="317" width="32" height="8" rx="5" fill="#1D4ED8"/>
+<text x="505" y="346" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="12">Jul</text>
+<text x="567" y="309" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12" font-weight="700">0</text>
+<rect x="551" y="317" width="32" height="8" rx="5" fill="#1D4ED8"/>
+<text x="567" y="346" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="12">Aug</text>
+<text x="629" y="309" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12" font-weight="700">0</text>
+<rect x="613" y="317" width="32" height="8" rx="5" fill="#1D4ED8"/>
+<text x="629" y="346" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="12">Sep</text>
+<text x="691" y="309" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12" font-weight="700">1</text>
+<rect x="675" y="317" width="32" height="8" rx="5" fill="#1D4ED8"/>
+<text x="691" y="346" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="12">Oct</text>
+<text x="753" y="202" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12" font-weight="700">38</text>
+<rect x="737" y="210" width="32" height="115" rx="5" fill="#2563EB"/>
+<text x="753" y="346" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="12">Nov</text>
+
+
+  <!-- Streak Summary Box -->
+  <rect x="836" y="148" width="336" height="225" rx="10" fill="#091224" stroke="#1E293B"/>
+  <text x="860" y="182" fill="#64748B" font-family="Consolas, monospace" font-size="12" font-weight="700">ACTIVE DAYS</text>
+  <text x="860" y="206" fill="#FFFFFF" font-family="Impact, Arial Black, sans-serif" font-size="22">6</text>
+
+  <text x="860" y="236" fill="#64748B" font-family="Consolas, monospace" font-size="12" font-weight="700">LONGEST STREAK</text>
+  <text x="860" y="260" fill="#FFFFFF" font-family="Impact, Arial Black, sans-serif" font-size="22">4 days</text>
+
+  <text x="860" y="290" fill="#64748B" font-family="Consolas, monospace" font-size="12" font-weight="700">CURRENT STREAK</text>
+  <text x="860" y="314" fill="#FFFFFF" font-family="Impact, Arial Black, sans-serif" font-size="22">4 days</text>
+
+  <text x="860" y="342" fill="#64748B" font-family="Consolas, monospace" font-size="12" font-weight="700">BEST DAY</text>
+  <text x="860" y="364" fill="#FFFFFF" font-family="Impact, Arial Black, sans-serif" font-size="20">20 · 28 Nov</text>
+
+  <text x="1172" y="392" text-anchor="end" fill="#475569" font-family="Consolas, monospace" font-size="11">Updated 01 Dec 2026, 01:00 UTC</text>
+</svg>

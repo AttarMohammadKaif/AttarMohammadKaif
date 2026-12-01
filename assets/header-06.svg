@@ -1,0 +1,7 @@
+<svg width="1200" height="54" viewBox="0 0 1200 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="54" rx="8" fill="#060D1A" stroke="#1E293B"/>
+  <rect x="16" y="13" width="34" height="28" rx="6" fill="#0F172A" stroke="#1D4ED8"/>
+  <text x="33" y="32" text-anchor="middle" fill="#3B82F6" font-family="Consolas, monospace" font-size="13" font-weight="700">06</text>
+  <text x="64" y="35" fill="#FFFFFF" font-family="Impact, Arial Black, sans-serif" font-size="24" letter-spacing="1.5">LET'S CONNECT</text>
+  <line x1="360" y1="27" x2="1180" y2="27" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
