@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- HERO BANNER (Auto-generated SVG) -->
+<!-- HERO BANNER -->
 <img src="./assets/hero.svg" width="100%" alt="Attar Mohamad Kaif Hero Banner"/>
 
 <br/>
@@ -46,22 +46,8 @@ B.Tech Computer Science & Engineering graduate (**8.5 CGPA, First-Class Distinct
 
 <br/>
 
-<!-- CONTRIBUTION SNAKE -->
-<table width="100%">
-<tr>
-<td bgcolor="#060D1A">
-
-<div align="left">
-  <img src="https://img.shields.io/badge/CONTRIBUTION_SNAKE-060D1A?style=for-the-badge&logo=github&logoColor=2563EB" alt="Contribution Snake"/>
-</div>
-
-<div align="center">
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/AttarMohammadKaif/AttarMohammadKaif/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</div>
-
-</td>
-</tr>
-</table>
+<!-- MATCHING DARK-NAVY CONTRIBUTION SNAKE CARD -->
+<img src="./assets/snake-card.svg" width="100%" alt="Contribution Snake Card"/>
 
 <br/><br/>
 
@@ -81,11 +67,11 @@ B.Tech Computer Science & Engineering graduate (**8.5 CGPA, First-Class Distinct
 
 | Project | What it covers | Stack |
 | :--- | :--- | :--- |
-| **[Campaign Management Web App](https://github.com/AttarMohammadKaif)** | Full-stack platform to create, schedule, and track campaigns with user auth, CRUD APIs, and SQL-aggregated click/conversion analytics. | `Python` `Django REST` `React` `MySQL` |
-| **[Inventory Management REST API](https://github.com/AttarMohammadKaif)** | RESTful backend managing products, orders, and stock levels with JWT authentication, Pydantic validation, and Swagger/OpenAPI docs. | `FastAPI` `SQLAlchemy` `Pydantic` `MySQL` |
-| **[Retail Sales & Inventory System](https://github.com/AttarMohammadKaif)** | Normalized 3NF relational database with automated stock triggers, `COMMIT`/`ROLLBACK` transactions, custom indexes, and Pandas EDA. | `MySQL` `PL/SQL` `Python` `Pandas` |
-| **[Interactive Sales & KPI Dashboard](https://github.com/AttarMohammadKaif)** | End-to-end BI dashboard backed by a SQL star-schema data layer with regional, category, and monthly trend drill-downs. | `Power BI` `SQL` `Pandas` `Excel` |
-| **[ML Classification & Forecasting Suite](https://github.com/AttarMohammadKaif)** | NLP Spam Classifier (TF-IDF + Naive Bayes), Telecom Churn Predictor (Random Forest), and Retail Sales Regressor ($R^2$ / RMSE). | `scikit-learn` `NLTK` `NumPy` `Seaborn` |
+| **[Campaign Management Web App](https://github.com/AttarMohammadKaif)** | Full-stack platform to create, schedule, and track marketing campaigns with user auth, CRUD APIs, and SQL-aggregated click/conversion analytics. | ![Python](https://img.shields.io/badge/Python-060D1A?style=flat-square&logo=python&logoColor=3B82F6) ![Django](https://img.shields.io/badge/DRF-060D1A?style=flat-square&logo=django&logoColor=3B82F6) ![React](https://img.shields.io/badge/React-060D1A?style=flat-square&logo=react&logoColor=3B82F6) ![MySQL](https://img.shields.io/badge/MySQL-060D1A?style=flat-square&logo=mysql&logoColor=3B82F6) |
+| **[Inventory Management REST API](https://github.com/AttarMohammadKaif)** | RESTful backend managing products, orders, and stock levels with JWT authentication, Pydantic validation, and Swagger/OpenAPI docs. | ![FastAPI](https://img.shields.io/badge/FastAPI-060D1A?style=flat-square&logo=fastapi&logoColor=3B82F6) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-060D1A?style=flat-square&logo=python&logoColor=3B82F6) ![MySQL](https://img.shields.io/badge/MySQL-060D1A?style=flat-square&logo=mysql&logoColor=3B82F6) |
+| **[Retail Sales & Inventory System](https://github.com/AttarMohammadKaif)** | Normalized 3NF relational database with automated stock triggers, `COMMIT`/`ROLLBACK` transactions, custom indexes, and Pandas EDA. | ![MySQL](https://img.shields.io/badge/MySQL-060D1A?style=flat-square&logo=mysql&logoColor=3B82F6) ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-060D1A?style=flat-square&logo=oracle&logoColor=3B82F6) ![Pandas](https://img.shields.io/badge/Pandas-060D1A?style=flat-square&logo=pandas&logoColor=3B82F6) |
+| **[Interactive Sales & KPI Dashboard](https://github.com/AttarMohammadKaif)** | End-to-end BI dashboard backed by a SQL star-schema data layer with regional, category, and monthly trend drill-downs. | ![Power BI](https://img.shields.io/badge/Power_BI-060D1A?style=flat-square&logo=powerbi&logoColor=3B82F6) ![SQL](https://img.shields.io/badge/SQL-060D1A?style=flat-square&logo=databricks&logoColor=3B82F6) ![Excel](https://img.shields.io/badge/Excel-060D1A?style=flat-square&logo=microsoftexcel&logoColor=3B82F6) |
+| **[ML Classification & Forecasting Suite](https://github.com/AttarMohammadKaif)** | NLP Spam Classifier (TF-IDF + Naive Bayes), Telecom Churn Predictor (Random Forest), and Retail Sales Regressor ($R^2$ / RMSE). | ![scikit-learn](https://img.shields.io/badge/scikit--learn-060D1A?style=flat-square&logo=scikitlearn&logoColor=3B82F6) ![Python](https://img.shields.io/badge/NLTK-060D1A?style=flat-square&logo=python&logoColor=3B82F6) ![NumPy](https://img.shields.io/badge/NumPy-060D1A?style=flat-square&logo=numpy&logoColor=3B82F6) |
 
 <div align="center">
 
