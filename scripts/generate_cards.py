@@ -408,3 +408,43 @@ write_svg(
 </svg>
 """,
 )
+# 7. WRAPPED DARK-NAVY CONTRIBUTION SNAKE CARD
+import re
+
+snake_inner = ""
+if os.path.exists("dist/snake.svg"):
+    with open("dist/snake.svg", "r", encoding="utf-8") as sf:
+        raw_snake = sf.read()
+    # Extract inner SVG content (styles + animated elements)
+    m = re.search(r"<svg[^>]*>(.*)</svg>", raw_snake, flags=re.DOTALL)
+    if m:
+        snake_inner = m.group(1)
+
+write_svg(
+    "snake-card.svg",
+    f"""
+<svg width="1200" height="255" viewBox="0 0 1200 255" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="255" rx="14" fill="#060D1A" stroke="#1E293B"/>
+
+  <!-- Card Header -->
+  <text x="32" y="38" fill="#FFFFFF" font-family="Impact, Arial Black, sans-serif" font-size="20" letter-spacing="1.2">CONTRIBUTION SNAKE</text>
+  <text x="1168" y="38" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="13" font-weight="600">{stats['total_contribs']} contributions in the last year</text>
+
+  <!-- Embedded Animated Snake Grid (scaled & centered to fill card width) -->
+  <g transform="translate(32, 54) scale(1.29)">
+    <svg width="880" height="125" viewBox="0 0 880 125" overflow="hidden">
+      {snake_inner}
+    </svg>
+  </g>
+
+  <!-- Bottom Legend -->
+  <text x="1030" y="236" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="11">Less</text>
+  <rect x="1040" y="226" width="12" height="12" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.8"/>
+  <rect x="1057" y="226" width="12" height="12" rx="2.5" fill="#1E3A8A"/>
+  <rect x="1074" y="226" width="12" height="12" rx="2.5" fill="#1D4ED8"/>
+  <rect x="1091" y="226" width="12" height="12" rx="2.5" fill="#2563EB"/>
+  <rect x="1108" y="226" width="12" height="12" rx="2.5" fill="#38BDF8"/>
+  <text x="1130" y="236" fill="#64748B" font-family="Consolas, monospace" font-size="11">More</text>
+</svg>
+""",
+)
