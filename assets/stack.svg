@@ -2,7 +2,7 @@
   <rect width="1200" height="430" rx="14" fill="#060D1A" stroke="#1E293B"/>
   <text x="36" y="46" fill="#FFFFFF" font-family="Impact, Arial Black, sans-serif" font-size="24" letter-spacing="1.5">STACK</text>
   <line x1="112" y1="38" x2="155" y2="38" stroke="#2563EB" stroke-width="3"/>
-  <text x="36" y="106" fill="#2563EB" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">LANGUAGES & CORE</text>
+  <text x="36" y="106" fill="#2563EB" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">LANGUAGES &amp; CORE</text>
 <rect x="245" y="85" width="136" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
 <text x="313.0" y="106" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Python (OOP)</text>
 <rect x="393" y="85" width="84" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
@@ -15,7 +15,7 @@
 <text x="771.5" y="106" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">JavaScript (ES6+)</text>
 <rect x="874" y="85" width="136" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
 <text x="942.0" y="106" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">HTML5 / CSS3</text>
-<text x="36" y="160" fill="#2563EB" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">BACKEND & WEB</text>
+<text x="36" y="160" fill="#2563EB" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">BACKEND &amp; WEB</text>
 <rect x="245" y="139" width="84" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
 <text x="287.0" y="160" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Django</text>
 <rect x="341" y="139" width="127" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
@@ -28,7 +28,7 @@
 <text x="763.0" y="160" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Pydantic</text>
 <rect x="825" y="139" width="84" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
 <text x="867.0" y="160" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">React</text>
-<text x="36" y="214" fill="#2563EB" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">DATABASES & TUNING</text>
+<text x="36" y="214" fill="#2563EB" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">DATABASES &amp; TUNING</text>
 <rect x="245" y="193" width="84" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
 <text x="287.0" y="214" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">MySQL</text>
 <rect x="341" y="193" width="118" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
@@ -39,9 +39,9 @@
 <text x="612.5" y="214" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">MongoDB</text>
 <rect x="670" y="193" width="172" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
 <text x="756.0" y="214" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Window Functions</text>
-<rect x="854" y="193" width="190" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
-<text x="949.0" y="214" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Triggers & Indexes</text>
-<text x="36" y="268" fill="#2563EB" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">DATA ENG & BI</text>
+<rect x="854" y="193" width="226" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
+<text x="967.0" y="214" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Triggers &amp; Indexes</text>
+<text x="36" y="268" fill="#2563EB" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">DATA ENG &amp; BI</text>
 <rect x="245" y="247" width="145" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
 <text x="317.5" y="268" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">ETL Pipelines</text>
 <rect x="402" y="247" width="127" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
@@ -54,31 +54,31 @@
 <text x="833.0" y="268" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Pandas / NumPy</text>
 <rect x="922" y="247" width="154" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
 <text x="999.0" y="268" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Advanced Excel</text>
-<text x="36" y="322" fill="#2563EB" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">AI, ML & NLP</text>
+<text x="36" y="322" fill="#2563EB" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">AI, ML &amp; NLP</text>
 <rect x="245" y="301" width="136" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
 <text x="313.0" y="322" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">scikit-learn</text>
-<rect x="393" y="301" width="145" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
-<text x="465.5" y="322" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">NLTK & TF-IDF</text>
-<rect x="550" y="301" width="154" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
-<text x="627.0" y="322" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Classification</text>
-<rect x="716" y="301" width="118" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
-<text x="775.0" y="322" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Regression</text>
-<rect x="846" y="301" width="127" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
-<text x="909.5" y="322" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">A/B Testing</text>
-<rect x="985" y="301" width="208" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
-<text x="1089.0" y="322" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Matplotlib / Seaborn</text>
-<text x="36" y="376" fill="#2563EB" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">TOOLS & SECURITY</text>
-<rect x="245" y="355" width="136" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
-<text x="313.0" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Git & GitHub</text>
-<rect x="393" y="355" width="91" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
-<text x="438.5" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Postman</text>
-<rect x="496" y="355" width="181" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
-<text x="586.5" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Swagger / OpenAPI</text>
-<rect x="689" y="355" width="109" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
-<text x="743.5" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Streamlit</text>
-<rect x="810" y="355" width="84" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
-<text x="852.0" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Figma</text>
-<rect x="906" y="355" width="199" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
-<text x="1005.5" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Cisco Packet Tracer</text>
+<rect x="393" y="301" width="181" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
+<text x="483.5" y="322" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">NLTK &amp; TF-IDF</text>
+<rect x="586" y="301" width="154" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
+<text x="663.0" y="322" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Classification</text>
+<rect x="752" y="301" width="118" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
+<text x="811.0" y="322" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Regression</text>
+<rect x="882" y="301" width="127" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
+<text x="945.5" y="322" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">A/B Testing</text>
+<rect x="1021" y="301" width="208" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
+<text x="1125.0" y="322" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Matplotlib / Seaborn</text>
+<text x="36" y="376" fill="#2563EB" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">TOOLS &amp; SECURITY</text>
+<rect x="245" y="355" width="172" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
+<text x="331.0" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Git &amp; GitHub</text>
+<rect x="429" y="355" width="91" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
+<text x="474.5" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Postman</text>
+<rect x="532" y="355" width="181" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
+<text x="622.5" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Swagger / OpenAPI</text>
+<rect x="725" y="355" width="109" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
+<text x="779.5" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Streamlit</text>
+<rect x="846" y="355" width="84" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
+<text x="888.0" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Figma</text>
+<rect x="942" y="355" width="199" height="32" rx="7" fill="#0B1324" stroke="#1E293B"/>
+<text x="1041.5" y="376" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Cisco Packet Tracer</text>
 
 </svg>
