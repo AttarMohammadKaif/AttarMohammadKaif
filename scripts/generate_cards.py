@@ -238,12 +238,12 @@ write_svg(
 
 # 4. TECH STACK CARD
 stack_rows = [
-    ("LANGUAGES & CORE", ["Python (OOP)", "SQL", "PL/SQL", "DSA", "JavaScript (ES6+)", "HTML5 / CSS3"]),
-    ("BACKEND & WEB", ["Django", "Django REST", "FastAPI", "SQLAlchemy", "Pydantic", "React"]),
-    ("DATABASES & TUNING", ["MySQL", "SQL Server", "Oracle", "MongoDB", "Window Functions", "Triggers & Indexes"]),
-    ("DATA ENG & BI", ["ETL Pipelines", "Star Schema", "Power BI", "Tableau", "Pandas / NumPy", "Advanced Excel"]),
-    ("AI, ML & NLP", ["scikit-learn", "NLTK & TF-IDF", "Classification", "Regression", "A/B Testing", "Matplotlib / Seaborn"]),
-    ("TOOLS & SECURITY", ["Git & GitHub", "Postman", "Swagger / OpenAPI", "Streamlit", "Figma", "Cisco Packet Tracer"]),
+    ("LANGUAGES &amp; CORE", ["Python (OOP)", "SQL", "PL/SQL", "DSA", "JavaScript (ES6+)", "HTML5 / CSS3"]),
+    ("BACKEND &amp; WEB", ["Django", "Django REST", "FastAPI", "SQLAlchemy", "Pydantic", "React"]),
+    ("DATABASES &amp; TUNING", ["MySQL", "SQL Server", "Oracle", "MongoDB", "Window Functions", "Triggers &amp; Indexes"]),
+    ("DATA ENG &amp; BI", ["ETL Pipelines", "Star Schema", "Power BI", "Tableau", "Pandas / NumPy", "Advanced Excel"]),
+    ("AI, ML &amp; NLP", ["scikit-learn", "NLTK &amp; TF-IDF", "Classification", "Regression", "A/B Testing", "Matplotlib / Seaborn"]),
+    ("TOOLS &amp; SECURITY", ["Git &amp; GitHub", "Postman", "Swagger / OpenAPI", "Streamlit", "Figma", "Cisco Packet Tracer"]),
 ]
 
 rows_svg = ""
