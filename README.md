@@ -47,11 +47,21 @@ B.Tech Computer Science & Engineering graduate (**8.5 CGPA, First-Class Distinct
 <br/>
 
 <!-- CONTRIBUTION SNAKE -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AttarMohammadKaif/AttarMohammadKaif/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AttarMohammadKaif/AttarMohammadKaif/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/AttarMohammadKaif/AttarMohammadKaif/output/github-contribution-grid-snake.svg" width="100%"/>
-</picture>
+<table width="100%">
+<tr>
+<td bgcolor="#060D1A">
+
+<div align="left">
+  <img src="https://img.shields.io/badge/CONTRIBUTION_SNAKE-060D1A?style=for-the-badge&logo=github&logoColor=2563EB" alt="Contribution Snake"/>
+</div>
+
+<div align="center">
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/AttarMohammadKaif/AttarMohammadKaif/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+</div>
+
+</td>
+</tr>
+</table>
 
 <br/><br/>
 
