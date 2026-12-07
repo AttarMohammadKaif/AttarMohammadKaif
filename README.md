@@ -5,7 +5,7 @@
 
 <br/>
 
-<!-- SOCIAL & STAT BADGES -->
+<!-- SOCIAL & STATS BADGES -->
 <a href="https://www.linkedin.com/in/mohamad-kaif-attar-b5b745397/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/AttarMohammadKaif"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="mailto:attarmkmh@gmail.com"><img src="https://img.shields.io/badge/EMAIL-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
