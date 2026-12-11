@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="./assets/hero.svg" width="100%" alt="Attar Mohamad Kaif Hero Banner"/>
+<img src="./assets/hero.svg?v=2" width="100%" alt="Attar Mohamad Kaif Hero Banner"/>
 
 <br/>
 
