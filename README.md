@@ -32,9 +32,7 @@ B.Tech Computer Science & Engineering graduate (**8.5 CGPA, First-Class Distinct
 <img src="./assets/header-02.svg" width="100%" alt="02 Tech Stack"/>
 
 <br/>
-
 <img src="./assets/stack.svg" width="100%" alt="Tech Stack Card"/>
-
 <br/><br/>
 
 <!-- 03 GITHUB ANALYTICS -->
